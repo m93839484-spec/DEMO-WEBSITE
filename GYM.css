@@ -1,0 +1,191 @@
+body{
+    margin-top: 0px;
+    /* padding-top: 0px; */
+    margin-left: 0px;
+    margin-right: 0px;
+    font-family: sans-serif;
+}
+ #form-heading{
+    margin-right: 140px;
+} 
+
+#upper-navegation-bar{
+    background-color: rgb(238, 238, 63);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+    padding-top: 0px;
+    align-items: center;
+    font-size: xx-large;
+}
+#upper-navegation-bar a{
+    padding-right: 50px;
+    text-decoration: none;
+    font-size: large;
+}
+#logo{
+    height: 50px;
+    width: 50px;
+    z-index: -1;
+}
+.container {
+    background-image: url(gym\ bg\ img.jpeg);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-size: cover;
+  display: flex;
+  text-align: center;
+  color: white;
+  justify-content: flex-end;
+  padding-top: 100px;
+  padding-bottom: 160px;
+}
+#form form input{
+    display: flex;
+    flex-direction: column;
+    display: block;
+    margin: auto;
+    margin-bottom: 17px;
+    margin-right: 150px;
+    border-radius: 40px;
+    text-align: center;
+    font-family: "Sour Gummy", sans-serif;
+    font-size: x-large;
+}
+#submit{
+    margin-right: 160px;
+    border-radius: 40px;
+    text-align: center;
+    font-family: "Sour Gummy", sans-serif;
+    font-size: x-large;
+}
+.join {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+
+}
+.our{
+    position: absolute;
+    top: 100px;
+    left: 10px;
+}
+.gym{
+    position: absolute;
+    top: 200px;
+    left: 10px;
+}
+#video{
+    display: flex;
+    align-items: center;
+    margin-left: 80px;
+}
+#thing{
+    display: flex;
+    background-color: aqua;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+#dummy-text{
+    margin-left: 40px;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+#business{
+    display: flex;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    /* margin-top: 50px;
+    margin-bottom: 50px; */
+    /* margin-left: 40px; */
+    background-color: rgb(254, 254, 116);
+}
+#business a{
+    margin-left: 140px;
+}
+.magnify:hover{
+    transform: scale(1.1);
+    transition-duration: 1s;
+    border-radius: 10%;
+}
+#scroll-text p{
+    /* background-color: darkgray; */
+    /* height: 100px;
+    width: 700px; */
+    text-align: center;
+    margin-left: 90px;
+    margin-right: 90px;
+}
+#animation{
+    display: flex;
+     margin-left: 200px; 
+     margin-right: 10px; 
+     margin-top: 50px;
+}
+
+#rotation:hover{
+    transform: rotate(360deg);
+    transition-duration: 4s;
+    transition-timing-function: ease-out;
+    border-radius: 25%;
+}
+
+#animation-text{
+    /* display: flex; */
+    margin-left: 50px; 
+    /* background-color: aqua; */
+    margin-right: 150px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#animation-text:hover{
+    transform: scale(1.2);
+    transition-duration: 1s;
+    border-radius: 25%;
+}
+#p2{
+     display: flex;
+     margin-right: 200px; 
+     margin-left: 80px;
+     margin-top: 50px;
+}
+#p2-text{
+    display: flex;
+    /* background-color: aqua; */
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    /* padding-top: 70px;
+    padding-bottom: 80px; */
+    margin-right: 90px;
+    margin-left: 150px;
+
+}
+#p2-text:hover{
+     transform: scale(1.2);
+    transition-duration: 1s;
+    border-radius: 25%;
+}
+#p3{
+    display: flex;
+     margin-left: 200px; 
+     margin-right: 10px;
+     margin-top: 60px;
+}
+#p3-text{
+    /* display: flex; */
+    margin-left: 50px; 
+    /* background-color: aqua; */
+    margin-right: 150px;
+    margin-TOP: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#p3-text:hover{
+     transform: scale(1.2);
+    transition-duration: 1s;
+    border-radius: 25%;
+}
